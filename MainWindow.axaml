@@ -1,0 +1,13 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Katalog.MainWindow"
+        Title="Katalog pozycji" Width="620" Height="480">
+  <StackPanel Margin="16" Spacing="10">
+    <TextBlock Text="Lista pozycji" FontSize="24" FontWeight="Bold" />
+    <ListBox Name="PositionList" Height="300" />
+    <Button Click="OnDetailsClick" Content="Pokaż szczegóły" />
+    <Button Click="OnAddClick" Content="Dodaj pozycję" />
+    <Button Click="OnCountClick" Content="Policz" />
+    <TextBlock Name="CountText" />
+  </StackPanel>
+</Window>

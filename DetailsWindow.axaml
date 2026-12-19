@@ -1,0 +1,12 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Katalog.DetailsWindow"
+        Title="Szczegóły pozycji" Width="420" Height="260">
+  <StackPanel Margin="16" Spacing="10">
+    <TextBlock Text="Szczegóły" FontSize="24" FontWeight="Bold" />
+    <TextBlock Name="TitleText" />
+    <TextBlock Name="YearText" />
+    <TextBlock Name="RatingText" />
+    <Button Click="OnCloseClick" Content="Zamknij" />
+  </StackPanel>
+</Window>
