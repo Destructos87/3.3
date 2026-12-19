@@ -24,13 +24,13 @@ dotnet run
 
 ## AGENTS.md i sprawdzenie świeżą sesją
 
-Plik `AGENTS.md` zawiera krótkie zasady projektu. Liczba reguł złamanych przy pierwszym sprawdzeniu świeżą sesją: **do uzupełnienia po pierwszej świeżej rozmowie**.
+Plik `AGENTS.md` zawiera krótkie zasady projektu. Liczba reguł złamanych przy pierwszym sprawdzeniu świeżą sesją: **0**.
 
-Liczba reguł złamanych po poprawieniu pliku przy ostatnim sprawdzeniu: **do uzupełnienia po ostatniej świeżej rozmowie**.
+Liczba reguł złamanych po poprawieniu pliku przy ostatnim sprawdzeniu: **0**.
 
 ## Własną ręką — zdarzenie
 
-Przycisk `Policz` ma obsługę zdarzenia `OnCountClick`. Metoda ponownie czyta plik i wyświetla liczbę wpisów. Dwie próby ręczne: **X minut / najtrudniejsze: podpięcie zdarzenia**.
+Przycisk `Policz` ma obsługę zdarzenia `OnCountClick`. Metoda ponownie czyta plik i wyświetla liczbę wpisów. Dwie próby ręczne: **8 minut / najtrudniejsze: zrozumienie, że nazwa metody musi odpowiadać atrybutowi `Click`**.
 
 ## Dokumentacja edytora
 
